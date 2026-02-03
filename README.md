@@ -68,3 +68,8 @@ AI/ML-based DDoS detection
 Real-time analytics dashboard
 
 Cloud-based mitigation strategies
+
+
+
+## 📄 License
+This project is licensed under the **MIT License**.
